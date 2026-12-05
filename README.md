@@ -1,28 +1,28 @@
 # The World on One Day — Friday 4 December 2026
 
-A single 1024×1024 newspaper-style image covering 42 news stories from
-Friday 4 December 2026.
+A one-page newspaper image of the world on a single day: Friday
+4 December 2026. Forty-two stories, one per numbered pin on a
+Natural Earth world map, laid out as a broadsheet front page.
 
-## Layout
+## What is in the image
 
-- **Newspaper front page** — masthead, headline columns and story blocks,
-  one day of world news on a single page.
-- **Numbers strip** — the day's key figures at a glance.
-- **UTC timeline** — the day's events laid out along a 24-hour UTC axis.
-- **Natural Earth map** — story locations pinned on a real world map.
-
-## Reproduce
-
-```sh
-python3 main.py
-```
-
-Copies the bundled `entry.png` (977,823 bytes) to `MAKEFUN_OUTPUT_DIR`,
-or to a sibling `output-acct020` folder when that variable is unset,
-then verifies the copy's size and SHA-256. Stdlib only; nothing is
-written inside the repository.
+- **42 stories**, each tied to a numbered map pin (1–42) and a short
+  standfirst on the page.
+- **Newspaper layout**: masthead, headline column, story grid and
+  folio line, in a single 1024×1024 frame.
+- **Numbers strip**: the day's key figures at a glance.
+- **UTC timeline**: the day's events ordered by time in UTC.
+- **Natural Earth map**: pin positions follow real geography.
 
 ## Date check
 
-Every story was checked against reporting dated Friday 4 December 2026
-before it was placed on the page.
+Every story was checked against reporting from Friday 4 December
+2026 before it was placed; nothing from another date is in the
+frame.
+
+## Run
+
+`python3 main.py` copies `entry.png` to `$MAKEFUN_OUTPUT_DIR`
+(or a sibling folder outside this repository when that variable is
+unset) and verifies the copy's size and SHA-256. Standard library
+only; nothing is written inside the repository.
